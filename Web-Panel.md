@@ -1,0 +1,1 @@
+The developers at CadiaHQ have spent time and money providing the player a more accessible user interface for managing their Kingdom. A MultiCraft username and password is provided at the creation of a Kingdom, and the web panel is accessible using the [not operational] link, http://kingdoms.cadianetwork.com/
